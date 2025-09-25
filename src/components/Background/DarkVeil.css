@@ -1,0 +1,9 @@
+.darkveil-canvas {
+  position: fixed;  /* lock to the viewport */
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;    /* full screen */
+  z-index: 0;       /* behind everything */
+  display: block;
+}
